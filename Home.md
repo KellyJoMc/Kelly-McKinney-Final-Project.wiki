@@ -12,3 +12,5 @@ You can find my data wrangling file [here.](https://github.com/KellyJoMc/Kelly-M
 My random forest machine learning analysis and model can be found [here.](https://github.com/KellyJoMc/Kelly-McKinney-Final-Project/blob/main/MachineLearning_RandomForest2.ipynb)
 
 Additional analyses (chi-squares, logistic regression models), can be found [here](https://github.com/KellyJoMc/Kelly-McKinney-Final-Project/blob/main/Logistic%20Regression.ipynb) and [here.](https://github.com/KellyJoMc/Kelly-McKinney-Final-Project/blob/main/Chi-Squares.ipynb)
+
+Watch my [presentation ](https://vimeo.com/697208382) of my project. 
